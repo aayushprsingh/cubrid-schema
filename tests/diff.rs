@@ -331,7 +331,10 @@ fn column_metadata_coverage_notes_map_to_model_fields() {
     let report = diff(&base, &other_note);
     assert_eq!(
         summary(&report.changes),
-        [(ChangeKind::Changed, "tables/ALICE.child/columns/y/data_type")]
+        [(
+            ChangeKind::Changed,
+            "tables/ALICE.child/columns/y/data_type"
+        )]
     );
     assert_eq!(report.changes[0].reason, None);
 }
